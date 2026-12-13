@@ -7,10 +7,10 @@
       "summary": "Things to do, on a day and time",
       "icon": "list",
       "tint": "orange",
-      "version": "1.0.0",
-      "changes": "The first version.",
+      "version": "1.1.0",
+      "changes": "A reminder no longer needs a year, and none is shown where her calendar counts none.",
       "wakes": true,
-      "sha256": "7908dc58be97731703355d0982d0500b8c797b9eb8ec75c7d4518515fbed6fc8"
+      "sha256": "f3395439c93ade3f64c4b200a1e15ea18ea3fee2d6bdf075d100b3a97e0423a8"
     },
     {
       "id": "weather",
@@ -18,14 +18,14 @@
       "summary": "Today and the week ahead",
       "icon": "sun",
       "tint": "blue",
-      "version": "1.0.0",
-      "changes": "The first version.",
+      "version": "1.0.1",
+      "changes": "Shows no year where her calendar counts none.",
       "wakes": false,
       "reaches": [
         "api.open-meteo.com",
         "geocoding-api.open-meteo.com"
       ],
-      "sha256": "b407c6664fd538c2d5cad8d433d1ba3aee0257c7779b6799caabda833fc3031f"
+      "sha256": "f4f9ad64358ae826fece6e754a55bbe4db6b60f2b97cddba708dd84885191847"
     },
     {
       "id": "search",
