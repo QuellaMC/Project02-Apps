@@ -45,14 +45,14 @@
     {
       "id": "chatgpt",
       "name": "ChatGPT",
-      "summary": "Ask a stronger model for help",
+      "summary": "Ask ChatGPT a question",
       "icon": "bulb",
       "tint": "indigo",
-      "version": "1.0.0",
-      "changes": "The first version.",
+      "version": "1.0.1",
+      "changes": "Tells her she is asking ChatGPT, an AI assistant, and no longer calls it a stronger model.",
       "wakes": false,
       "account": "chatgpt",
-      "sha256": "4b099e461862a827684781fa998e5c11b89cfc362aa61d85851a9ec358215dfa"
+      "sha256": "d186b51fb0fd9099ab69ecef7d4eeaff86ae2159463c83f10ca7bbb5193f7345"
     }
   ]
 }
